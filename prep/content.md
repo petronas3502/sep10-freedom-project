@@ -48,5 +48,10 @@ Topic: **Hospitals/healthcare**
   * [Medisafe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5XMqZOoOcgL4vZSuVdsTAcgyLi1Tc6AB9EhmTXmH9rPOA4JCd_fqSsbU&s=10)
 
 ## Part B: possible future technology
-* Idea
-  * Detail
+* A palm reader 
+  * It scand your palm and determines what is going on in your body.
+  * It is able to show your temperature and symptoms 
+* A face scanner
+  * scans your face and determines what illnesses or skin conditions you have
+  * only take a few minutes to procces and give out information 
+
