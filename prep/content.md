@@ -51,9 +51,12 @@ Topic: **Hospitals/healthcare**
 * A palm reader 
   * It scand your palm and determines what is going on in your body.
   * It is able to show your temperature and symptoms 
+  * takes less than a minute 
+  * notifies your doctor if anything is different or out of ordinary
 * A face scanner
   * scans your face and determines what illnesses or skin conditions you have
   * only take a few minutes to procces and give out information 
+  * sends important data to doctor 
 * Smart mirror
   * vital checks
   * scans muscles and makes sure nothing is wrong with them
