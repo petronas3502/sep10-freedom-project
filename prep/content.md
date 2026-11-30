@@ -54,4 +54,12 @@ Topic: **Hospitals/healthcare**
 * A face scanner
   * scans your face and determines what illnesses or skin conditions you have
   * only take a few minutes to procces and give out information 
-
+* Smart mirror
+  * vital checks
+  * scans muscles and makes sure nothing is wrong with them
+  * checks blood and heart rate 
+* Care robot
+  * robot that takes care of people with illnesses 
+  * scans peoples bodies for any problems
+  * makes sure everything in your body stays stable
+  * send data to your doctor 
