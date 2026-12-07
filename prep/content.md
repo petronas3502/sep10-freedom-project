@@ -1,7 +1,7 @@
 # Content
 Topic: **Hospitals/healthcare**
 
-## What are hospitals and healthcare?
+## What are hospitals and what is healthcare?
 * Healthcare is something that has developed over time where people take care of their health and bodies.
 * Hospitals are places where you can go to check on your body and check out any issues you may have within you. Hospitals have developed over time from simple places to help someone with their health to complex tools and machines being used.
 
