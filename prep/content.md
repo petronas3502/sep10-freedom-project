@@ -5,7 +5,7 @@ Topic: **Hospitals/healthcare**
 * Hospitals are places where you can go to check on your body and check out any issues you may have within you. Over time, hospitals have developed from simple places with simple tools used to help someone with their health to complex tools and machines being used to better take care of someones health.
 * Healthcare is something that has developed over time where people take care of their health and bodies and it is also used in hospitals to keep track of your health and any problems in your body.
 
-## Categories
+## Apps and tools used in hospitals
 * Most complex 
 * Electrocardiogram 
   * test how the heart is beating
@@ -47,7 +47,7 @@ Topic: **Hospitals/healthcare**
   * caregiver support
   * [Medisafe](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5XMqZOoOcgL4vZSuVdsTAcgyLi1Tc6AB9EhmTXmH9rPOA4JCd_fqSsbU&s=10)
 
-## Part B: possible future technology
+## Possible future technology in hospitals
 * A palm reader 
   * It scand your palm and determines what is going on in your body.
   * It is able to show your temperature and symptoms 
