@@ -19,6 +19,7 @@ to be creative with my mind. i have also improved in this skill because creativi
 To summarize, this skill has helped me become more creative in thinking and creating new things especially in the future.
 
 ### Consideration 
+I have improved on this skill because it has helped me become more considerate about things and think more about those things and their effects on others and in the future. This skill has helped me think more deeply about things and how their outcome would result and it has also made me start to think about things on a deeper level and consider what it could and would do.
 
 
 [Previous](entry02.md) | [Next](entry04.md)
