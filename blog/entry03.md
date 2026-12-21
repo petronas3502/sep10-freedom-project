@@ -14,7 +14,8 @@ i also used ai in my thinking and i thought about how we can use it for more pos
 In this part of my project, i have improved on the skills:
 
 ### Creativity 
-
+I have improved on this skill because i used to not be able to imagine things or think about things that dont exist and havimg
+to be creative with my mind. 
 
 ### Consideration 
 
