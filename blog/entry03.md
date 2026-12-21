@@ -15,7 +15,7 @@ In this part of my project, i have improved on the skills:
 
 ### Creativity 
 I have improved on this skill because i used to not be able to imagine things or think about things that dont exist and havimg
-to be creative with my mind. 
+to be creative with my mind. i have also improved in this skill because creativity can be hard for some people and for me it sometimes is dificult. 
 
 ### Consideration 
 
