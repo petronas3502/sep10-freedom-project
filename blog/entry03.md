@@ -13,6 +13,10 @@ i also used ai in my thinking and i thought about how we can use it for more pos
 ## Skills
 In this part of my project, i have improved on the skills:
 
+### Creativity 
+
+
+### Consideration 
 
 
 [Previous](entry02.md) | [Next](entry04.md)
