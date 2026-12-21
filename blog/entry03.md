@@ -7,6 +7,8 @@
 ## Engineering design process (EDP)
 
 
+## Skills
+
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
