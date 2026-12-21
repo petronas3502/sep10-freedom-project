@@ -7,7 +7,8 @@ In part B, we had to come up with possible future gadgets in our topic and dewcr
 and by also using what we have today and thinking on how they can grow and expand in the future with my topic, hospitals and healthcare. <a href="https://ansonl6952.github.io/sep10-freedom-project/">This</a> is an example from a student with the same topic as mine that i looked at and got some inspiration from.
 
 ## Engineering design process (EDP)
-
+In this stage, i brainstormed ideas and had to think in the future and imagine what new gadgets that dont already exist in the world, will exist later in the world over time. I thought about the gadgets we have today in hospitals and then i thought about newer gasgets that can be similar to them but also very different and unique.
+i also used ai in my thinking and i thought about how we can use it for more positive things like healthcare and helping others in health and within the body. 
 
 ## Skills
 
