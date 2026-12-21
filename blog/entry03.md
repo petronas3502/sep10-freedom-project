@@ -8,7 +8,7 @@ and by also using what we have today and thinking on how they can grow and expan
 
 ## Engineering design process (EDP)
 In this stage, i brainstormed ideas and had to think in the future and imagine what new gadgets that dont already exist in the world, will exist later in the world over time. I thought about the gadgets we have today in hospitals and then i thought about newer gasgets that can be similar to them but also very different and unique.
-i also used ai in my thinking and i thought about how we can use it for more positive things like healthcare and helping others in health and within the body. 
+i also used ai in my thinking and i thought about how we can use it for more positive things like healthcare and helping others in health and within the body. My next steps i believ are going to be researching more on my topic and finding more information to apply on my website to help others learn more about my topic which is hospitals and healthcare.
 
 ## Skills
 
