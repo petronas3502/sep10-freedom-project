@@ -1,7 +1,10 @@
 # Entry 3
 ##### 12/14/26
 
-## Content
+## Content: How I brainstormed part B
+
+
+## Engineering design process (EDP)
 
 
 [Previous](entry02.md) | [Next](entry04.md)
